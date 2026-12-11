@@ -1,2 +1,18 @@
+# Output of scripts/bvh_to_fbx.py and scripts/download_bvh.sh (large, regenerated)
 Data/unity_fbx_files/*
 Data/momask_bvh_files/*
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Blender backup and temporary save files (file.blend1, file.blend2, file.blend@).
+# Backup files that were committed before this rule are still tracked.
+*.blend[0-9]
+*.blend[0-9][0-9]
+*.blend@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
