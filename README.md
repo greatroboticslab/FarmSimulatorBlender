@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/made%20for-Unity-222c37?logo=unity&logoColor=white" alt="Made for Unity">
 </p>
 
-<p align="center"><a href="#crop-models">Crop models</a> &nbsp;|&nbsp; <a href="#what-is-in-this-repository">Folders</a> &nbsp;|&nbsp; <a href="#quick-start">Quick start</a> &nbsp;|&nbsp; <a href="#guides">Guides</a></p>
+<p align="center"><a href="#crop-models">Crop models</a> &nbsp;|&nbsp; <a href="#what-is-in-this-repository">Folders</a> &nbsp;|&nbsp; <a href="#quick-start">Quick start</a> &nbsp;|&nbsp; <a href="#guides">Guides</a> &nbsp;|&nbsp; <a href="docs/REPO_MAP.md">Where did a file go?</a></p>
 
 ## Crop models
 
@@ -40,19 +40,52 @@ Each crop folder has its own README with pictures, sizes and triangle counts. [`
 
 ## What is in this repository
 
+```
+models/                  3D models, grouped by kind (see models/README.md)
+  Crops/                 the crop models above, Blender 4.4
+  vggt_scans/            scanned crops after the VGGT guide
+  BlenderWIP/            the cabbage, work in progress
+  Tractor/  Tools/       the tractor and plow, hand tools
+  Map/  Misc/            map pieces, markers and helpers
+Plants/                  earlier plant models (stays here for now, see below)
+Rover/                   the rovers and their parts (stays here for now)
+Humanoid Animations/     humanoid animations, .blend and .fbx
+Tractor Animations/      humanoid animations for driving the tractor
+Unity Armature.fbx       the Unity humanoid skeleton the animations are retargeted to
+Unity Humanoid.fbx       the Unity humanoid mannequin
+Data/                    motion data, conversion tests, VGGT scan inputs
+scripts/                 conversion scripts and the copy-to-Unity script
+docs/                    guides, the repository map, and docs/media/ for pictures
+scratch/                 loose test files that nothing depends on
+```
+
 | Folder | What it holds |
 |---|---|
 | [`models/Crops/`](models/Crops/) | The crop models above: strawberry, cucumber, watermelon, lettuce, spinach, bell pepper, apple, corn, soybean and dandelion. Blender 4.4 files with packed textures. |
-| [`Plants/`](Plants/) | Earlier plant models as .obj, with a few .blend files: bell pepper, corn, dandelion, soybean, the dirt row, plastic mulch and the pepper stake. |
 | [`models/vggt_scans/`](models/vggt_scans/) | Scanned (VGGT) models after the post-processing guide below: apple, bell pepper, cabbage, strawberry plant. |
 | [`models/BlenderWIP/`](models/BlenderWIP/) | The cabbage, work in progress. |
-| [`Rover/`](Rover/), [`models/Tractor/`](models/Tractor/), [`models/Tools/`](models/Tools/) | The rovers and their parts, the tractor and plow, and hand tools. |
+| [`models/Tractor/`](models/Tractor/), [`models/Tools/`](models/Tools/) | The tractor and plow, and hand tools. |
 | [`models/Map/`](models/Map/), [`models/Misc/`](models/Misc/) | Map pieces (building, dirt patch, ground plane) and small helpers (markers, waypoint cone, person template). |
+| [`Plants/`](Plants/) | Earlier plant models as .obj, with a few .blend files: bell pepper, corn, dandelion, soybean, strawberry, tomato, the dirt row, plastic mulch and the pepper stake. |
+| [`Rover/`](Rover/) | The rovers and their parts. |
 | [`Humanoid Animations/`](Humanoid%20Animations/), [`Tractor Animations/`](Tractor%20Animations/) | Humanoid animation .blend files with their .fbx exports. |
-| [`Data/`](Data/) | Motion data and conversion tests (.fbx, .bvh). `Data/unity_fbx_files` and `Data/momask_bvh_files` are not tracked. |
+| `Unity Armature.fbx`, `Unity Humanoid.fbx` | The Unity humanoid skeleton and mannequin. [`scripts/bvh_to_fbx.py`](scripts/bvh_to_fbx.py) loads the skeleton to retarget .bvh motions. |
+| [`Data/`](Data/) | Motion data and conversion tests (.fbx, .bvh), and the VGGT scan inputs (`vggt_images/`, `vggt_raw/`). `Data/unity_fbx_files` and `Data/momask_bvh_files` are not tracked. |
 | [`scripts/`](scripts/) | The .bvh and .npz conversion scripts and the copy-to-Unity script. |
-| [`docs/`](docs/) | The step-by-step guides. |
+| [`docs/`](docs/) | The step-by-step guides, and [`docs/REPO_MAP.md`](docs/REPO_MAP.md), which lists where every moved file went. |
 | [`docs/media/`](docs/media/) | Pictures used by the READMEs and guides, and a screen recording in `docs/media/recordings/`. |
+| [`scratch/`](scratch/) | Loose test files that used to sit at the top level. Nothing refers to them. |
+
+The folders were reorganized in December 2026: files moved with `git mv`, nothing was deleted, and no model, picture or motion file was changed. [`docs/REPO_MAP.md`](docs/REPO_MAP.md) has the old and new path of every moved file. Folders made in that change have lower-case names; older folders kept their names, so tools and people that know them still find them.
+
+`Plants/`, `Rover/`, `Humanoid Animations/` and `Tractor Animations/` are still at the top level on purpose. Some .blend files in them load textures that are not packed, through paths relative to the .blend file that climb two folders up. Moving these folders one level deeper would change where Blender looks for those textures. They can join `models/` (and a new `animations/` folder) once their textures are packed or relinked in Blender. `Data/` and `scripts/` stay because the scripts run from `scripts/` and use `../Data/` and `../Unity Armature.fbx`.
+
+## Adding files
+
+- A new crop goes in `models/Crops/<Name>/`, laid out like the others (see [`models/Crops/README.md`](models/Crops/README.md)). Other models go in the matching folder under `models/` (see [`models/README.md`](models/README.md)).
+- Pack textures into the .blend file (File > External Data > Pack Resources) or keep them in the model's own folder, so the folder can move without breaking texture paths.
+- Pictures for a README or guide go in `docs/media/`. Quick tests go in `scratch/`, not at the top level.
+- Blender backup files (`.blend1`) and Python bytecode are ignored by `.gitignore`. Backup files committed before that rule are still tracked.
 
 ## Quick start
 
@@ -78,3 +111,4 @@ The humanoid, the tractor and the rovers of the simulator are here too, with the
 | [Preparing a scanned (VGGT) model](docs/vggt_post_processing.md) | Fifteen steps with pictures: import the remeshed point cloud, place it at the origin, lay out its UVs, cut away the background, export it for Unity. |
 | [File conversion](docs/file_conversion.md) | Importing, exporting and previewing .npz motion files (IsaacLab), and turning MoMask .bvh files into .fbx animations for Unity. |
 | [Crop models](models/Crops/README.md) | How the crop files are laid out and how to use a model in Unity. |
+| [Repository map](docs/REPO_MAP.md) | The old and new path of every file moved in the December 2026 reorganization, and why some folders stayed where they were. |
