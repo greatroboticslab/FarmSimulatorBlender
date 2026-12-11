@@ -66,4 +66,4 @@ Remeshed VGGT pointclouds need to be processed in Blender before they can be exp
 
 ![vggt15](media/bl15.png "Step 15")
 
-15. Export the mesh as an .obj to the output/ folder.
+15. Export the mesh as an .obj to the models/vggt_scans/ folder, in a subfolder named after the crop.
