@@ -6,7 +6,7 @@ Here are the handy tools for file conversion to make assets workable with blende
 
 ## .npz Conversion
 
-![npz_screenshot](../npz.png "A converted .npz file viewed in a motion viewer.")
+![npz_screenshot](media/npz.png "A converted .npz file viewed in a motion viewer.")
 
 ### Importing
 
@@ -30,7 +30,7 @@ motion_loader.py is used to view statistic of a .npz animation. To run:
 
 ## MoMask / .bvh Conversion
 
-![bvh_screenshot](../bvh.png "Retargeting a .bvh to the Unity skeleton.")
+![bvh_screenshot](media/bvh.png "Retargeting a .bvh to the Unity skeleton.")
 
 ### Automatically
 

@@ -1,4 +1,4 @@
-<p align="center"><img src="Media/readme/banner.jpg" alt="Strawberries, corn, apples, lettuce and a watermelon from the crop models" width="100%"></p>
+<p align="center"><img src="docs/media/readme/banner.jpg" alt="Strawberries, corn, apples, lettuce and a watermelon from the crop models" width="100%"></p>
 
 <h1 align="center">Farm Simulator Blender Assets</h1>
 
@@ -19,22 +19,22 @@
 
 <table>
   <tr>
-    <td align="center" width="20%"><a href="Crops/Strawberry/"><img src="Media/readme/strawberry.jpg" alt="Strawberry" width="100%"><br><b>Strawberry</b></a><br><sub>3 plants, 3 fruit</sub></td>
-    <td align="center" width="20%"><a href="Crops/Cucumber/"><img src="Media/readme/cucumber.jpg" alt="Cucumber" width="100%"><br><b>Cucumber</b></a><br><sub>2 plants, 3 fruit</sub></td>
-    <td align="center" width="20%"><a href="Crops/Watermelon/"><img src="Media/readme/watermelon.jpg" alt="Watermelon" width="100%"><br><b>Watermelon</b></a><br><sub>2 plants, 3 fruit</sub></td>
-    <td align="center" width="20%"><a href="Crops/Lettuce/"><img src="Media/readme/lettuce.jpg" alt="Lettuce" width="100%"><br><b>Lettuce</b></a><br><sub>3 plants</sub></td>
-    <td align="center" width="20%"><a href="Crops/Spinach/"><img src="Media/readme/spinach.jpg" alt="Spinach" width="100%"><br><b>Spinach</b></a><br><sub>3 plants</sub></td>
+    <td align="center" width="20%"><a href="Crops/Strawberry/"><img src="docs/media/readme/strawberry.jpg" alt="Strawberry" width="100%"><br><b>Strawberry</b></a><br><sub>3 plants, 3 fruit</sub></td>
+    <td align="center" width="20%"><a href="Crops/Cucumber/"><img src="docs/media/readme/cucumber.jpg" alt="Cucumber" width="100%"><br><b>Cucumber</b></a><br><sub>2 plants, 3 fruit</sub></td>
+    <td align="center" width="20%"><a href="Crops/Watermelon/"><img src="docs/media/readme/watermelon.jpg" alt="Watermelon" width="100%"><br><b>Watermelon</b></a><br><sub>2 plants, 3 fruit</sub></td>
+    <td align="center" width="20%"><a href="Crops/Lettuce/"><img src="docs/media/readme/lettuce.jpg" alt="Lettuce" width="100%"><br><b>Lettuce</b></a><br><sub>3 plants</sub></td>
+    <td align="center" width="20%"><a href="Crops/Spinach/"><img src="docs/media/readme/spinach.jpg" alt="Spinach" width="100%"><br><b>Spinach</b></a><br><sub>3 plants</sub></td>
   </tr>
   <tr>
-    <td align="center" width="20%"><a href="Crops/BellPepper/"><img src="Media/readme/bellpepper.jpg" alt="Bell pepper" width="100%"><br><b>Bell pepper</b></a><br><sub>2 plants, 3 fruit</sub></td>
-    <td align="center" width="20%"><a href="Crops/Apple/"><img src="Media/readme/apple.jpg" alt="Apple" width="100%"><br><b>Apple</b></a><br><sub>3 plants, 3 fruit</sub></td>
-    <td align="center" width="20%"><a href="Crops/Corn/"><img src="Media/readme/corn.jpg" alt="Corn" width="100%"><br><b>Corn</b></a><br><sub>2 plants, 2 fruit</sub></td>
-    <td align="center" width="20%"><a href="Crops/Soybean/"><img src="Media/readme/soybean.jpg" alt="Soybean" width="100%"><br><b>Soybean</b></a><br><sub>2 plants, 2 fruit</sub></td>
-    <td align="center" width="20%"><a href="Crops/Dandelion/"><img src="Media/readme/dandelion.jpg" alt="Dandelion (weed)" width="100%"><br><b>Dandelion (weed)</b></a><br><sub>2 plants</sub></td>
+    <td align="center" width="20%"><a href="Crops/BellPepper/"><img src="docs/media/readme/bellpepper.jpg" alt="Bell pepper" width="100%"><br><b>Bell pepper</b></a><br><sub>2 plants, 3 fruit</sub></td>
+    <td align="center" width="20%"><a href="Crops/Apple/"><img src="docs/media/readme/apple.jpg" alt="Apple" width="100%"><br><b>Apple</b></a><br><sub>3 plants, 3 fruit</sub></td>
+    <td align="center" width="20%"><a href="Crops/Corn/"><img src="docs/media/readme/corn.jpg" alt="Corn" width="100%"><br><b>Corn</b></a><br><sub>2 plants, 2 fruit</sub></td>
+    <td align="center" width="20%"><a href="Crops/Soybean/"><img src="docs/media/readme/soybean.jpg" alt="Soybean" width="100%"><br><b>Soybean</b></a><br><sub>2 plants, 2 fruit</sub></td>
+    <td align="center" width="20%"><a href="Crops/Dandelion/"><img src="docs/media/readme/dandelion.jpg" alt="Dandelion (weed)" width="100%"><br><b>Dandelion (weed)</b></a><br><sub>2 plants</sub></td>
   </tr>
 </table>
 
-<p align="center"><img src="Media/readme/fruit.jpg" alt="The fruit models: strawberries, cucumbers, watermelons, bell peppers, apples, ears of corn and soybean pods" width="100%"></p>
+<p align="center"><img src="docs/media/readme/fruit.jpg" alt="The fruit models: strawberries, cucumbers, watermelons, bell peppers, apples, ears of corn and soybean pods" width="100%"></p>
 
 Each crop folder has its own README with pictures, sizes and triangle counts. [`Crops/README.md`](Crops/README.md) explains how the files are laid out and how to take a model into Unity.
 
@@ -52,7 +52,7 @@ Each crop folder has its own README with pictures, sizes and triangle counts. [`
 | [`Data/`](Data/) | Motion data and conversion tests (.fbx, .bvh). `Data/unity_fbx_files` and `Data/momask_bvh_files` are not tracked. |
 | [`scripts/`](scripts/) | The .bvh and .npz conversion scripts and the copy-to-Unity script. |
 | [`docs/`](docs/) | The step-by-step guides. |
-| [`Media/`](Media/), [`Recordings/`](Recordings/) | Pictures used by the READMEs, and a screen recording. |
+| [`docs/media/`](docs/media/) | Pictures used by the READMEs and guides, and a screen recording in `docs/media/recordings/`. |
 
 ## Quick start
 
@@ -69,7 +69,7 @@ The older files (animations, rovers, tractor, the earlier plants) were made with
 
 The humanoid, the tractor and the rovers of the simulator are here too, with the humanoid's animations as .blend files and .fbx exports.
 
-<p align="center"><img src="screenshot.png" alt="Tractor animation example" width="80%"></p>
+<p align="center"><img src="docs/media/screenshot.png" alt="Tractor animation example" width="80%"></p>
 
 ## Guides
 
