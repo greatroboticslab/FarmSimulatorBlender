@@ -111,4 +111,5 @@ The humanoid, the tractor and the rovers of the simulator are here too, with the
 | [Preparing a scanned (VGGT) model](docs/vggt_post_processing.md) | Fifteen steps with pictures: import the remeshed point cloud, place it at the origin, lay out its UVs, cut away the background, export it for Unity. |
 | [File conversion](docs/file_conversion.md) | Importing, exporting and previewing .npz motion files (IsaacLab), and turning MoMask .bvh files into .fbx animations for Unity. |
 | [Crop models](models/Crops/README.md) | How the crop files are laid out and how to use a model in Unity. |
+| [Crop modeling tutorials](docs/crop_modeling_tutorials.md) | Free video tutorials by other people for making each crop in Blender (tomato, corn, soybean, pepper, cucumber, strawberry, apple, watermelon, lettuce, spinach, dandelion), plus plants and leaves in general and getting a model into Unity. |
 | [Repository map](docs/REPO_MAP.md) | The old and new path of every file moved in the December 2026 reorganization, and why some folders stayed where they were. |

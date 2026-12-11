@@ -35,6 +35,10 @@ The plants here are the full-detail versions (about 150,000 triangles each). The
 (6,000 to 30,000 triangles near the camera and a second, lighter one for far away), which live in the simulator project under
 `Assets/Resources/RealCrops`.
 
+## Learning to make these models
+
+Want to learn how plants and fruit like these are made in Blender? [Crop modeling tutorials](../../docs/crop_modeling_tutorials.md) lists free video tutorials by other people for each crop, plus plants and leaves in general and getting a model into Unity.
+
 ## Pictures
 
 **Strawberry**
